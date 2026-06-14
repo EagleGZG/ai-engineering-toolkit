@@ -1,0 +1,22 @@
+# 安全红线：绝对不能提交到公开仓库的内容
+
+## 凭证类
+# .env .env.local .env.production .env.*
+# *credentials* *secret* *.pem *.key *.p12 *.pfx
+# service-account.json google-credentials.json
+
+## 公司敏感信息
+# 任何包含公司内网 IP、内部域名、服务器配置的内容
+# 任何包含真实客户数据、订单数据的内容
+# 任何包含 API Key、Token、密码、数据库连接串的内容
+# 任何内部系统截图或导出数据
+
+## 生成/临时文件
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.cache/
+dist/
+build/
